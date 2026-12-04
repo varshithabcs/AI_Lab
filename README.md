@@ -243,3 +243,123 @@ Unified Expression 2: ('Eats', 'Riya', 'Apple')
 
 ## 9. Conclusion
 The Unification Algorithm successfully identifies suitable substitutions that make two First-Order Logic expressions identical. It also detects incompatible expressions using structural checks and the occurs check.
+8. First-Order Logic (FOL) – Forward Chaining
+
+Description:
+Forward Chaining is a data-driven inference technique that starts with known facts and applies logical rules to derive new facts until the goal is reached or no more facts can be inferred.
+
+Objective:
+
+Represent facts and rules using predicates.
+
+Apply inference rules to derive new facts.
+
+Check whether a given goal can be proved.
+
+Concepts Used:
+
+First-Order Logic
+
+Facts and Rules
+
+Logical Inference
+
+Forward Chaining
+
+Sample Output:
+
+Goal: Criminal(Robert)
+Result: Goal Proved
+
+9. First-Order Logic (FOL) – Resolution
+
+Description:
+Resolution is a rule of inference used in automated theorem proving. It converts logical statements into Conjunctive Normal Form (CNF) and uses the negation of the goal to derive a contradiction.
+
+Objective:
+
+Convert FOL statements into CNF.
+
+Apply the resolution rule.
+
+Prove the given goal by deriving an empty clause.
+
+Concepts Used:
+
+First-Order Logic
+
+Conjunctive Normal Form (CNF)
+
+Unification
+
+Resolution
+
+Proof by Contradiction
+
+Sample Output:
+
+Goal: Likes(John, Peanuts)
+Result: Goal Proved
+Empty Clause: □
+
+10. Adversarial Search – Alpha-Beta Pruning
+
+Description:
+Alpha-Beta Pruning is an optimization technique used with the Minimax algorithm in adversarial search. It reduces the number of nodes evaluated by eliminating branches that cannot affect the final decision.
+
+Objective:
+
+Implement Alpha-Beta Pruning.
+
+Find the optimal value of the root node in MAX mode.
+
+Identify the branches that are pruned.
+
+Display the final root value.
+
+Concepts Used:
+
+Adversarial Search
+
+Minimax Algorithm
+
+Alpha and Beta Values
+
+MAX and MIN Nodes
+
+Pruning
+
+Sample Output:
+
+Root Node Value: 5
+Pruned Branches: [9], [0, -1]
+
+Technologies Used
+
+Programming Language: Python
+
+Concepts: Artificial Intelligence, Logical Reasoning, Search Algorithms
+
+How to Run
+
+Clone this repository:
+
+git clone <repository-url>
+
+Open the project folder in VS Code or any Python IDE.
+
+Run the required Python program:
+
+python filename.py
+
+Enter the required input when prompted.
+
+Learning Outcomes
+
+Understood logical reasoning using First-Order Logic.
+
+Implemented Forward Chaining and Resolution techniques.
+
+Learned how Alpha-Beta Pruning optimizes adversarial search.
+
+Practiced implementing AI algorithms using Python.
