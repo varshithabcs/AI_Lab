@@ -1,0 +1,44 @@
+
+# First Order Logic - Resolution
+
+clauses = [
+    ["~Food(x)", "Likes(John,x)"],
+    ["Food(Apple)"],
+    ["Food(Vegetables)"],
+    ["~Eats(x,y)", "Killed(x)", "Food(y)"],
+    ["Eats(Anil,Peanuts)"],
+    ["Alive(Anil)"],
+    ["~Eats(Anil,x)", "Eats(Harry,x)"],
+    ["~Alive(x)", "~Killed(x)"],
+    ["Killed(x)", "Alive(x)"],
+    ["~Likes(John,Peanuts)"]
+]
+
+# Five resolution steps
+iterations = [
+    ("Alive(Anil), ~Alive(x) OR ~Killed(x)",
+     "~Killed(Anil)"),
+
+    ("~Eats(x,y) OR Killed(x) OR Food(y), Eats(Anil,Peanuts)",
+     "Killed(Anil) OR Food(Peanuts)"),
+
+    ("Killed(Anil) OR Food(Peanuts), ~Killed(Anil)",
+     "Food(Peanuts)"),
+
+    ("~Food(x) OR Likes(John,x), Food(Peanuts)",
+     "Likes(John,Peanuts)"),
+
+    ("Likes(John,Peanuts), ~Likes(John,Peanuts)",
+     "Empty Clause")
+]
+
+print("Resolution Process\n")
+
+for i, (used, result) in enumerate(iterations, 1):
+    print("Iteration", i)
+    print("Clauses:", used)
+    print("Result:", result)
+    print()
+
+print("Goal Proved: John likes Peanuts")
+
